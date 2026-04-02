@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    padding: 25px 400px;
+
+}
+ .back{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+
+ }
+ .fav{
+    text-decoration: none;
+    color:red;
+    font-size: 17px;
+   
+ }
+.card img{
+    width: 400px;
+    height: auto;
+    object-fit: cover;
+      
+}
+.tags p{
+    display: inline-block;
+    padding: 6px 8px;
+    border-radius: 8px;
+    font-size:16px;
+}
+.blue{
+    background-color: blue;
+
+}
+.green{
+    background-color: green;
+
+}
+.orange{
+    background-color:orange;
+}
+
+.Ingredients p{
+    display: inline-block;
+    background-color:pink;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-top: 0;
+}
+.Instructions{
+    font-size: 15px;   
+    margin-top: 0;
+}
+
+ 
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+
+}
